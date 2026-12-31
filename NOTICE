@@ -1,0 +1,18 @@
+Caveman
+Copyright 2026 Julius Brussee
+
+Before Caveman 3.0.0, the parts of the Caveman repository outside the
+Engine-linked runtime were licensed under the MIT License. Contributions made
+to those parts before 3.0.0 were received under the MIT License and remain
+available under it. Its copyright and permission notice is retained in
+LICENSE-MIT.
+
+Grunt for ai
+Changes Copyright 2026 Tensorwire LLC
+
+Grunt is a port of 11 skills of Caveman 5.1.0
+(https://github.com/JuliusBrussee/caveman, commit
+41d4d9afb04a62a4ced3285326998b44895493b1), under the Apache License 2.0 in
+LICENSE. Each skill file that was changed says so. "Caveman" is a trademark of
+Julius Brussee and is named here only to credit the original work. Grunt is not
+an official Caveman product.
